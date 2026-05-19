@@ -7,9 +7,7 @@ function useGetLangs() {
         queryFn: () => GetAllLangs(),
         staleTime: 5 * 60 * 1000, // Consider data stale after 10 minutes
         gcTime: 5 * 60 * 1000, // Keep data in cache for 20 minutes
-        retry: (failureCount, error) => {
-            return failureCount < 3;
-        }
+        
     });
     return query;
 }

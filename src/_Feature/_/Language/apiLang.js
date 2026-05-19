@@ -1,4 +1,4 @@
-import {backURL} from "../../vars.jsx";
+import {backURL} from "../../../vars";
 const section = "LG";
 
 
